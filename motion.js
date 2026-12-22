@@ -9,6 +9,7 @@
 
   // split headline into letters (the gradient word stays whole)
   $$("h1 span").forEach((line) =>
+    root.lang === "ar" ? line.classList.add("ch") :
     [...line.childNodes].forEach((n) => {
       if (n.nodeType !== 3) {
         n.classList.add("ch");
